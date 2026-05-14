@@ -1,0 +1,13 @@
+@import "tailwindcss";
+.test-hover:hover {
+    background-color: gray;
+     transition: color;
+      transition-duration: 300;
+      cursor: pointer;
+}
+.div-hover:hover {
+    background-color:honeydew;
+  transition: ease-in-out;
+    transition-duration: 200;
+
+}
